@@ -146,7 +146,7 @@ Business insights and recommendations based on the analysis.
 
 ## 📷 Dashboard Preview
 
-<img width="1000" alt="Dashboard Preview" src="dashboard.png">
+<img width="1864" height="592" alt="image" src="https://github.com/user-attachments/assets/5d8b6889-a414-4815-b77f-ebddd7608136" />
 
 ---
 
